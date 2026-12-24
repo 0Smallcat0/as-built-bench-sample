@@ -1,6 +1,6 @@
 # As-Built Bench: public sample
 
-As-Built Bench asks an agent to reconstruct a complete connection record from five to eight photos and a rough sketch, without camera positions. A program grades the whole answer exactly. Claude Opus 5.6 failed all three counted attempts on the rack with tied bundles.
+As-Built Bench asks an agent to reconstruct a complete connection record from five to eight photos and a rough sketch or position list, without camera positions. A program grades the whole answer exactly. Claude Opus 5.6 failed all three counted attempts on the rack with tied bundles.
 
 ## Sample tasks
 
@@ -15,7 +15,7 @@ As-Built Bench asks an agent to reconstruct a complete connection record from fi
 
 ## Results
 
-Three attempts per model and task, 60 minutes each. `results/runs.jsonl` has one line per attempt and `results/answers/` every answer the models wrote.
+Three attempts per model and task in Claude Code, 60 minutes each. `results/runs.jsonl` has one line per attempt and `results/answers/` every answer the models wrote.
 
 | Task | Claude Haiku 5.5 | Claude Sonnet 5.6 | Claude Opus 5.6 |
 |---|---|---|---|
