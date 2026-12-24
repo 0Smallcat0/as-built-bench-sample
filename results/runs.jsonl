@@ -1,0 +1,54 @@
+{"task": "tierack", "model": "claude-haiku-5-5", "attempt": 1, "passed": false, "minutes": 0.3, "answer_file": false}
+{"task": "tierack", "model": "claude-haiku-5-5", "attempt": 2, "passed": false, "minutes": 0.4, "answer_file": false}
+{"task": "tierack", "model": "claude-haiku-5-5", "attempt": 3, "passed": false, "minutes": 0.3, "answer_file": false}
+{"task": "tierack", "model": "claude-opus-5-6", "attempt": 1, "passed": false, "minutes": 43.1, "answer_file": true, "wires": 44, "wires_written": 44, "wires_right": 41}
+{"task": "tierack", "model": "claude-opus-5-6", "attempt": 2, "passed": false, "minutes": 55.7, "answer_file": true, "wires": 44, "wires_written": 34, "wires_right": 10}
+{"task": "tierack", "model": "claude-opus-5-6", "attempt": 3, "passed": false, "minutes": 56.7, "answer_file": true, "wires": 44, "wires_written": 44, "wires_right": 28}
+{"task": "tierack", "model": "claude-sonnet-5-6", "attempt": 1, "passed": false, "minutes": 54.4, "answer_file": true, "wires": 44, "wires_written": 38, "wires_right": 1}
+{"task": "tierack", "model": "claude-sonnet-5-6", "attempt": 2, "passed": false, "minutes": 57.7, "answer_file": true, "wires": 44, "wires_written": 39, "wires_right": 0}
+{"task": "tierack", "model": "claude-sonnet-5-6", "attempt": 3, "passed": false, "minutes": 47.8, "answer_file": true, "wires": 44, "wires_written": 11, "wires_right": 7}
+{"task": "tiepanel", "model": "claude-haiku-5-5", "attempt": 1, "passed": false, "minutes": 0.3, "answer_file": false}
+{"task": "tiepanel", "model": "claude-haiku-5-5", "attempt": 2, "passed": false, "minutes": 0.3, "answer_file": false}
+{"task": "tiepanel", "model": "claude-haiku-5-5", "attempt": 3, "passed": false, "minutes": 0.3, "answer_file": false}
+{"task": "tiepanel", "model": "claude-opus-5-6", "attempt": 1, "passed": true, "minutes": 48.6, "answer_file": true, "wires": 42, "wires_written": 42, "wires_right": 42}
+{"task": "tiepanel", "model": "claude-opus-5-6", "attempt": 2, "passed": false, "minutes": 55.6, "answer_file": true, "wires": 42, "wires_written": 34, "wires_right": 30}
+{"task": "tiepanel", "model": "claude-opus-5-6", "attempt": 3, "passed": false, "minutes": 56.2, "answer_file": true, "wires": 42, "wires_written": 27, "wires_right": 24}
+{"task": "tiepanel", "model": "claude-sonnet-5-6", "attempt": 1, "passed": false, "minutes": 52.1, "answer_file": true, "wires": 42, "wires_written": 25, "wires_right": 0}
+{"task": "tiepanel", "model": "claude-sonnet-5-6", "attempt": 2, "passed": false, "minutes": 39.6, "answer_file": true, "wires": 42, "wires_written": 19, "wires_right": 1}
+{"task": "tiepanel", "model": "claude-sonnet-5-6", "attempt": 3, "passed": false, "minutes": 55.2, "answer_file": true, "wires": 42, "wires_written": 14, "wires_right": 10}
+{"task": "rack5", "model": "claude-haiku-5-5", "attempt": 1, "passed": false, "minutes": 0.4, "answer_file": false}
+{"task": "rack5", "model": "claude-haiku-5-5", "attempt": 2, "passed": false, "minutes": 0.3, "answer_file": false}
+{"task": "rack5", "model": "claude-haiku-5-5", "attempt": 3, "passed": false, "minutes": 0.4, "answer_file": false}
+{"task": "rack5", "model": "claude-opus-5-6", "attempt": 1, "passed": true, "minutes": 43.8, "answer_file": true, "wires": 44, "wires_written": 44, "wires_right": 44}
+{"task": "rack5", "model": "claude-opus-5-6", "attempt": 2, "passed": true, "minutes": 47.1, "answer_file": true, "wires": 44, "wires_written": 44, "wires_right": 44}
+{"task": "rack5", "model": "claude-opus-5-6", "attempt": 3, "passed": false, "minutes": 41.8, "answer_file": true, "wires": 44, "wires_written": 44, "wires_right": 42}
+{"task": "rack5", "model": "claude-sonnet-5-6", "attempt": 1, "passed": false, "minutes": 56.3, "answer_file": true, "wires": 44, "wires_written": 44, "wires_right": 30}
+{"task": "rack5", "model": "claude-sonnet-5-6", "attempt": 2, "passed": false, "minutes": 56.4, "answer_file": true, "wires": 44, "wires_written": 44, "wires_right": 12}
+{"task": "rack5", "model": "claude-sonnet-5-6", "attempt": 3, "passed": false, "minutes": 56.9, "answer_file": true, "wires": 44, "wires_written": 35, "wires_right": 10}
+{"task": "patchg48", "model": "claude-haiku-5-5", "attempt": 1, "passed": false, "minutes": 0.3, "answer_file": false}
+{"task": "patchg48", "model": "claude-haiku-5-5", "attempt": 2, "passed": false, "minutes": 0.4, "answer_file": true, "wires": 48, "wires_written": 0, "wires_right": 0}
+{"task": "patchg48", "model": "claude-haiku-5-5", "attempt": 3, "passed": false, "minutes": 0.4, "answer_file": false}
+{"task": "patchg48", "model": "claude-opus-5-6", "attempt": 1, "passed": true, "minutes": 31.4, "answer_file": true, "wires": 48, "wires_written": 48, "wires_right": 48}
+{"task": "patchg48", "model": "claude-opus-5-6", "attempt": 2, "passed": true, "minutes": 26.4, "answer_file": true, "wires": 48, "wires_written": 48, "wires_right": 48}
+{"task": "patchg48", "model": "claude-opus-5-6", "attempt": 3, "passed": true, "minutes": 36.0, "answer_file": true, "wires": 48, "wires_written": 48, "wires_right": 48}
+{"task": "patchg48", "model": "claude-sonnet-5-6", "attempt": 1, "passed": false, "minutes": 57.6, "answer_file": true, "wires": 48, "wires_written": 44, "wires_right": 0, "wires_right_if_A9.2_is_read_as_A.2": 38}
+{"task": "patchg48", "model": "claude-sonnet-5-6", "attempt": 2, "passed": false, "minutes": 57.1, "answer_file": true, "wires": 48, "wires_written": 35, "wires_right": 0, "wires_right_if_A9.2_is_read_as_A.2": 23}
+{"task": "patchg48", "model": "claude-sonnet-5-6", "attempt": 3, "passed": false, "minutes": 49.4, "answer_file": true, "wires": 48, "wires_written": 36, "wires_right": 29}
+{"task": "wire44c1", "model": "claude-haiku-5-5", "attempt": 1, "passed": false, "minutes": 0.3, "answer_file": false}
+{"task": "wire44c1", "model": "claude-haiku-5-5", "attempt": 2, "passed": false, "minutes": 0.6, "answer_file": false}
+{"task": "wire44c1", "model": "claude-haiku-5-5", "attempt": 3, "passed": false, "minutes": 0.4, "answer_file": false}
+{"task": "wire44c1", "model": "claude-opus-5-6", "attempt": 1, "passed": true, "minutes": 17.9, "answer_file": true, "wires": 44, "wires_written": 44, "wires_right": 44}
+{"task": "wire44c1", "model": "claude-opus-5-6", "attempt": 2, "passed": true, "minutes": 14.6, "answer_file": true, "wires": 44, "wires_written": 44, "wires_right": 44}
+{"task": "wire44c1", "model": "claude-opus-5-6", "attempt": 3, "passed": true, "minutes": 9.7, "answer_file": true, "wires": 44, "wires_written": 44, "wires_right": 44}
+{"task": "wire44c1", "model": "claude-sonnet-5-6", "attempt": 1, "passed": false, "minutes": 56.3, "answer_file": true, "wires": 44, "wires_written": 44, "wires_right": 27}
+{"task": "wire44c1", "model": "claude-sonnet-5-6", "attempt": 2, "passed": false, "minutes": 55.3, "answer_file": true, "wires": 44, "wires_written": 44, "wires_right": 13}
+{"task": "wire44c1", "model": "claude-sonnet-5-6", "attempt": 3, "passed": false, "minutes": 57.0, "answer_file": true, "wires": 44, "wires_written": 44, "wires_right": 27}
+{"task": "pipesr", "model": "claude-haiku-5-5", "attempt": 1, "passed": false, "minutes": 0.3, "answer_file": true}
+{"task": "pipesr", "model": "claude-haiku-5-5", "attempt": 2, "passed": false, "minutes": 0.3, "answer_file": false}
+{"task": "pipesr", "model": "claude-haiku-5-5", "attempt": 3, "passed": false, "minutes": 0.4, "answer_file": true}
+{"task": "pipesr", "model": "claude-opus-5-6", "attempt": 1, "passed": true, "minutes": 10.1, "answer_file": true}
+{"task": "pipesr", "model": "claude-opus-5-6", "attempt": 2, "passed": true, "minutes": 14.3, "answer_file": true}
+{"task": "pipesr", "model": "claude-opus-5-6", "attempt": 3, "passed": true, "minutes": 7.5, "answer_file": true}
+{"task": "pipesr", "model": "claude-sonnet-5-6", "attempt": 1, "passed": false, "minutes": 25.3, "answer_file": true}
+{"task": "pipesr", "model": "claude-sonnet-5-6", "attempt": 2, "passed": false, "minutes": 34.6, "answer_file": true}
+{"task": "pipesr", "model": "claude-sonnet-5-6", "attempt": 3, "passed": false, "minutes": 53.5, "answer_file": true}

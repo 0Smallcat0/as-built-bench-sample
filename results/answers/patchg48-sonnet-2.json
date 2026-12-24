@@ -1,0 +1,179 @@
+{
+ "wires": [
+  {
+   "from": "A9.2",
+   "to": "C9.9",
+   "colour": "grey"
+  },
+  {
+   "from": "B9.7",
+   "to": "D9.2",
+   "colour": "grey"
+  },
+  {
+   "from": "F9.8",
+   "to": "H9.7",
+   "colour": "grey"
+  },
+  {
+   "from": "G9.12",
+   "to": "H9.10",
+   "colour": "grey"
+  },
+  {
+   "from": "C9.4",
+   "to": "H9.5",
+   "colour": "grey"
+  },
+  {
+   "from": "A9.5",
+   "to": "G9.5",
+   "colour": "grey"
+  },
+  {
+   "from": "D9.13",
+   "to": "H9.9",
+   "colour": "grey"
+  },
+  {
+   "from": "C9.12",
+   "to": "F9.7",
+   "colour": "grey"
+  },
+  {
+   "from": "B9.4",
+   "to": "H9.6",
+   "colour": "grey"
+  },
+  {
+   "from": "C9.7",
+   "to": "F9.6",
+   "colour": "grey"
+  },
+  {
+   "from": "B9.10",
+   "to": "F9.10",
+   "colour": "grey"
+  },
+  {
+   "from": "F9.12",
+   "to": "G9.9",
+   "colour": "grey"
+  },
+  {
+   "from": "D9.8",
+   "to": "H9.8",
+   "colour": "grey"
+  },
+  {
+   "from": "C9.3",
+   "to": "F9.2",
+   "colour": "grey"
+  },
+  {
+   "from": "D9.6",
+   "to": "E9.10",
+   "colour": "grey"
+  },
+  {
+   "from": "A9.1",
+   "to": "E9.3",
+   "colour": "grey"
+  },
+  {
+   "from": "A9.11",
+   "to": "C9.2",
+   "colour": "grey"
+  },
+  {
+   "from": "C9.1",
+   "to": "G9.1",
+   "colour": "grey"
+  },
+  {
+   "from": "D9.3",
+   "to": "F9.1",
+   "colour": "grey"
+  },
+  {
+   "from": "A9.3",
+   "to": "C9.10",
+   "colour": "grey"
+  },
+  {
+   "from": "A9.6",
+   "to": "A9.14",
+   "colour": "grey"
+  },
+  {
+   "from": "A9.4",
+   "to": "B9.11",
+   "colour": "grey"
+  },
+  {
+   "from": "C9.5",
+   "to": "G9.7",
+   "colour": "grey"
+  },
+  {
+   "from": "E9.12",
+   "to": "G9.10",
+   "colour": "grey"
+  },
+  {
+   "from": "C9.13",
+   "to": "H9.14",
+   "colour": "grey"
+  },
+  {
+   "from": "D9.1",
+   "to": "H9.4",
+   "colour": "grey"
+  },
+  {
+   "from": "G9.13",
+   "to": "H9.1",
+   "colour": "grey"
+  },
+  {
+   "from": "C9.8",
+   "to": "D9.7",
+   "colour": "grey"
+  },
+  {
+   "from": "A9.7",
+   "to": "G9.14",
+   "colour": "grey"
+  },
+  {
+   "from": "A9.12",
+   "to": "D9.11",
+   "colour": "grey"
+  },
+  {
+   "from": "A9.9",
+   "to": "B9.13",
+   "colour": "grey"
+  },
+  {
+   "from": "B9.5",
+   "to": "E9.5",
+   "colour": "grey"
+  },
+  {
+   "from": "B9.2",
+   "to": "G9.2",
+   "colour": "grey"
+  },
+  {
+   "from": "F9.9",
+   "to": "G9.4",
+   "colour": "grey"
+  },
+  {
+   "from": "A9.13",
+   "to": "E9.14",
+   "colour": "grey"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "wires": [
+  {
+   "from": "X3.8",
+   "to": "X4.2",
+   "colour": "grey"
+  },
+  {
+   "from": "K3.6",
+   "to": "X4.14",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.5",
+   "to": "X2.3",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.4",
+   "to": "K1.1",
+   "colour": "grey"
+  },
+  {
+   "from": "X2.9",
+   "to": "K4.5",
+   "colour": "grey"
+  },
+  {
+   "from": "X3.12",
+   "to": "X4.9",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.2",
+   "to": "X3.13",
+   "colour": "grey"
+  },
+  {
+   "from": "X3.6",
+   "to": "X4.10",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.14",
+   "to": "X2.7",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.13",
+   "to": "X4.8",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.8",
+   "to": "X2.2",
+   "colour": "grey"
+  },
+  {
+   "from": "X3.14",
+   "to": "X4.6",
+   "colour": "grey"
+  },
+  {
+   "from": "X2.14",
+   "to": "K4.2",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.1",
+   "to": "K1.5",
+   "colour": "grey"
+  }
+ ]
+}

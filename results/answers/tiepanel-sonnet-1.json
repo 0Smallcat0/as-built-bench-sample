@@ -1,0 +1,129 @@
+{
+ "wires": [
+  {
+   "from": "X3.4",
+   "to": "X3.6",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.7",
+   "to": "X2.2",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.10",
+   "to": "K4.5",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.4",
+   "to": "X2.1",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.12",
+   "to": "X2.5",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.14",
+   "to": "K4.1",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.1",
+   "to": "X3.14",
+   "colour": "grey"
+  },
+  {
+   "from": "X3.8",
+   "to": "X3.9",
+   "colour": "grey"
+  },
+  {
+   "from": "K3.4",
+   "to": "K4.4",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.3",
+   "to": "X3.13",
+   "colour": "grey"
+  },
+  {
+   "from": "K3.1",
+   "to": "K4.2",
+   "colour": "grey"
+  },
+  {
+   "from": "X3.5",
+   "to": "X4.10",
+   "colour": "grey"
+  },
+  {
+   "from": "X2.13",
+   "to": "K2.7",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.6",
+   "to": "X3.11",
+   "colour": "grey"
+  },
+  {
+   "from": "K1.8",
+   "to": "X4.12",
+   "colour": "grey"
+  },
+  {
+   "from": "X2.3",
+   "to": "X3.3",
+   "colour": "grey"
+  },
+  {
+   "from": "X2.4",
+   "to": "X3.2",
+   "colour": "grey"
+  },
+  {
+   "from": "K1.2",
+   "to": "X4.11",
+   "colour": "grey"
+  },
+  {
+   "from": "K1.4",
+   "to": "K1.7",
+   "colour": "grey"
+  },
+  {
+   "from": "X2.8",
+   "to": "K2.2",
+   "colour": "grey"
+  },
+  {
+   "from": "K1.6",
+   "to": "X4.13",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.8",
+   "to": "X1.9",
+   "colour": "grey"
+  },
+  {
+   "from": "X2.9",
+   "to": "K1.1",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.5",
+   "to": "X3.12",
+   "colour": "grey"
+  },
+  {
+   "from": "X1.11",
+   "to": "X2.12",
+   "colour": "grey"
+  }
+ ]
+}

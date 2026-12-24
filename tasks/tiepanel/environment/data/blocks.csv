@@ -1,0 +1,9 @@
+block,terminals,centre_x_cm,centre_y_cm,white_dot_at
+X1,14,-12,10,left end
+X2,14,10,10,left end
+K1,8,-16,0,lower end
+K2,8,-4,1,left end
+K3,8,6,0,lower end
+K4,8,16,1,lower end
+X3,14,-10,-10,left end
+X4,14,11,-10,left end

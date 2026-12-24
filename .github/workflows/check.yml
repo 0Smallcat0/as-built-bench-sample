@@ -1,0 +1,24 @@
+name: harbor
+on: [push, workflow_dispatch]
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs: {t: "${{ steps.l.outputs.t }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "t=$(ls tasks | jq -Rnc '[inputs]')" >> $GITHUB_OUTPUT
+  oracle_nop:
+    needs: list
+    runs-on: ubuntu-latest
+    strategy: {fail-fast: false, matrix: {task: "${{ fromJson(needs.list.outputs.t) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv tool install --python 3.12 harbor && harbor --version
+      - run: |
+          sed -i 's/^cpus = 6/cpus = 2/' tasks/${{ matrix.task }}/task.toml; sed -i 's|^memory_mb = .*|memory_mb = 6000|' tasks/${{ matrix.task }}/task.toml
+          harbor run -p tasks/${{ matrix.task }} --agent oracle -o out/oracle
+          harbor run -p tasks/${{ matrix.task }} --agent nop -o out/nop
+          for a in oracle nop; do echo "$a $(find out/$a -name reward.txt | xargs cat)"; done | tee sum.txt
+          grep -qx 'oracle 1' sum.txt && grep -qx 'nop 0' sum.txt

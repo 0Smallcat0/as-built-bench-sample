@@ -1,0 +1,5 @@
+block,terminals,centre_x_cm,centre_y_cm,white_dot_at
+P1,24,0,11,left end
+P2,24,0,7,left end
+P3,24,0,-7,left end
+P4,24,0,-11,left end

@@ -1,0 +1,244 @@
+{
+ "wires": [
+  {
+   "from": "A.5",
+   "to": "G.5",
+   "colour": "grey"
+  },
+  {
+   "from": "D.8",
+   "to": "H.8",
+   "colour": "grey"
+  },
+  {
+   "from": "C.13",
+   "to": "H.12",
+   "colour": "grey"
+  },
+  {
+   "from": "A.7",
+   "to": "B.14",
+   "colour": "grey"
+  },
+  {
+   "from": "C.5",
+   "to": "E.5",
+   "colour": "grey"
+  },
+  {
+   "from": "E.12",
+   "to": "G.10",
+   "colour": "grey"
+  },
+  {
+   "from": "B.12",
+   "to": "D.12",
+   "colour": "grey"
+  },
+  {
+   "from": "G.8",
+   "to": "H.13",
+   "colour": "grey"
+  },
+  {
+   "from": "B.4",
+   "to": "H.6",
+   "colour": "grey"
+  },
+  {
+   "from": "B.6",
+   "to": "H.1",
+   "colour": "grey"
+  },
+  {
+   "from": "A.3",
+   "to": "C.11",
+   "colour": "grey"
+  },
+  {
+   "from": "A.2",
+   "to": "C.9",
+   "colour": "grey"
+  },
+  {
+   "from": "B.10",
+   "to": "F.10",
+   "colour": "grey"
+  },
+  {
+   "from": "D.13",
+   "to": "H.9",
+   "colour": "grey"
+  },
+  {
+   "from": "F.8",
+   "to": "H.7",
+   "colour": "grey"
+  },
+  {
+   "from": "F.5",
+   "to": "G.7",
+   "colour": "grey"
+  },
+  {
+   "from": "D.3",
+   "to": "F.1",
+   "colour": "grey"
+  },
+  {
+   "from": "B.3",
+   "to": "C.1",
+   "colour": "grey"
+  },
+  {
+   "from": "C.6",
+   "to": "D.4",
+   "colour": "grey"
+  },
+  {
+   "from": "A.9",
+   "to": "E.11",
+   "colour": "grey"
+  },
+  {
+   "from": "B.2",
+   "to": "G.2",
+   "colour": "grey"
+  },
+  {
+   "from": "C.7",
+   "to": "F.6",
+   "colour": "grey"
+  },
+  {
+   "from": "B.1",
+   "to": "H.4",
+   "colour": "grey"
+  },
+  {
+   "from": "A.6",
+   "to": "D.14",
+   "colour": "grey"
+  },
+  {
+   "from": "C.3",
+   "to": "F.2",
+   "colour": "grey"
+  },
+  {
+   "from": "A.4",
+   "to": "B.11",
+   "colour": "grey"
+  },
+  {
+   "from": "C.12",
+   "to": "F.7",
+   "colour": "grey"
+  },
+  {
+   "from": "D.6",
+   "to": "E.10",
+   "colour": "grey"
+  },
+  {
+   "from": "A.12",
+   "to": "D.11",
+   "colour": "grey"
+  },
+  {
+   "from": "E.13",
+   "to": "G.4",
+   "colour": "grey"
+  },
+  {
+   "from": "C.4",
+   "to": "H.5",
+   "colour": "grey"
+  },
+  {
+   "from": "A.11",
+   "to": "C.2",
+   "colour": "grey"
+  },
+  {
+   "from": "F.12",
+   "to": "G.9",
+   "colour": "grey"
+  },
+  {
+   "from": "E.2",
+   "to": "G.3",
+   "colour": "grey"
+  },
+  {
+   "from": "B.7",
+   "to": "D.2",
+   "colour": "grey"
+  },
+  {
+   "from": "A.14",
+   "to": "G.14",
+   "colour": "grey"
+  },
+  {
+   "from": "C.10",
+   "to": "E.8",
+   "colour": "grey"
+  },
+  {
+   "from": "D.9",
+   "to": "H.14",
+   "colour": "grey"
+  },
+  {
+   "from": "C.8",
+   "to": "E.7",
+   "colour": "grey"
+  },
+  {
+   "from": "F.4",
+   "to": "G.1",
+   "colour": "grey"
+  },
+  {
+   "from": "G.13",
+   "to": "H.11",
+   "colour": "grey"
+  },
+  {
+   "from": "A.13",
+   "to": "E.14",
+   "colour": "grey"
+  },
+  {
+   "from": "F.13",
+   "to": "G.11",
+   "colour": "grey"
+  },
+  {
+   "from": "E.4",
+   "to": "H.2",
+   "colour": "grey"
+  },
+  {
+   "from": "A.8",
+   "to": "B.13",
+   "colour": "grey"
+  },
+  {
+   "from": "A.1",
+   "to": "E.3",
+   "colour": "grey"
+  },
+  {
+   "from": "B.8",
+   "to": "D.7",
+   "colour": "grey"
+  },
+  {
+   "from": "G.12",
+   "to": "H.10",
+   "colour": "grey"
+  }
+ ]
+}

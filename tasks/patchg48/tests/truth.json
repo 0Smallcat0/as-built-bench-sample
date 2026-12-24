@@ -1,0 +1,340 @@
+{
+ "wires": [
+  {
+   "ends": [
+    "A.5",
+    "G.5"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "D.8",
+    "H.8"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "C.13",
+    "H.12"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "A.7",
+    "B.14"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "C.5",
+    "E.5"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "E.12",
+    "G.10"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "B.12",
+    "D.12"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "G.8",
+    "H.13"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "B.4",
+    "H.6"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "B.6",
+    "H.1"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "A.3",
+    "C.11"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "A.2",
+    "C.9"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "B.10",
+    "F.10"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "D.13",
+    "H.9"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "F.8",
+    "H.7"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "F.5",
+    "G.7"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "D.3",
+    "F.1"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "B.3",
+    "C.1"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "C.6",
+    "D.4"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "A.9",
+    "E.11"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "B.2",
+    "G.2"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "C.7",
+    "F.6"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "B.1",
+    "H.4"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "A.6",
+    "D.14"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "C.3",
+    "F.2"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "A.4",
+    "B.11"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "C.12",
+    "F.7"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "D.6",
+    "E.10"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "A.12",
+    "D.11"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "E.13",
+    "G.4"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "C.4",
+    "H.5"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "A.11",
+    "C.2"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "F.12",
+    "G.9"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "E.2",
+    "G.3"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "B.7",
+    "D.2"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "A.14",
+    "G.14"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "C.10",
+    "E.8"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "D.9",
+    "H.14"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "C.8",
+    "E.7"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "F.4",
+    "G.1"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "G.13",
+    "H.11"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "A.13",
+    "E.14"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "F.13",
+    "G.11"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "E.4",
+    "H.2"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "A.8",
+    "B.13"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "A.1",
+    "E.3"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "B.8",
+    "D.7"
+   ],
+   "colour": "grey"
+  },
+  {
+   "ends": [
+    "G.12",
+    "H.10"
+   ],
+   "colour": "grey"
+  }
+ ]
+}
