@@ -2,6 +2,8 @@
 
 As-Built Bench asks an agent to reconstruct a complete connection record from five to eight photos and a rough sketch or position list, without camera positions. A program grades the whole answer exactly. Claude Opus 5.6 failed all three counted attempts on the rack with tied bundles.
 
+中文：給 AI 五到八張設備照片和一張草圖或位置表，要它還原整套接線或管路。程式逐條比對，錯一條就不算過。
+
 ## Sample tasks
 
 | Folder | Sample | Contents |
